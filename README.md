@@ -9,3 +9,5 @@ Staff engineer in San Francisco. I build the infrastructure other engineers ship
 ## Public work
 
 **[altiair](https://github.com/digitalnomd/altiair)** is DarkMesh, a decentralized sensor-fusion mesh on Raspberry Pi and Jetson hardware. Nodes elect a coordinator and keep working when one fails. Built at the NatSec Hackathon.
+
+**[loopctl](https://github.com/digitalnomd/loopctl)** is "k9s for agent loops," a Go terminal UI and scheduler for supervising recurring Claude agent jobs, with enforced budget and time limits and a human-approval inbox. Early stage.
